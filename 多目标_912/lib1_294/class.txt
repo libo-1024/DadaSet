@@ -1,0 +1,2 @@
+nc: 4
+names: ['harinet', 'mask', 'no_hat-hairnet', 'no_mask']

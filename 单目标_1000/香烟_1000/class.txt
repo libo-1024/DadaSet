@@ -1,0 +1,2 @@
+nc: 9
+names: ['mask', 'no_mask', 'hair_covered', 'hair_exposed', 'smoking', 'phoning', 'calling', 'uniform', 'no_uniform']

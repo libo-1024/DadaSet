@@ -1,0 +1,2 @@
+nc: 7
+names: ['chef_hat', 'chef_uniform', 'mask', 'no_hat', 'no_mask', 'no_uniform', 'phone_use']
